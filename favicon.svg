@@ -1,0 +1,26 @@
+<svg color="#fff" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <rect width="240" height="240" fill="#0a0a0a"/>
+  <defs>
+    <mask id="pz-huecos">
+      <rect width="240" height="240" fill="#fff"/>
+      <circle cx="62.15" cy="182.3" r="9.5" fill="#000"/>
+      <circle cx="172.47" cy="63.67" r="7" fill="#000"/>
+    </mask>
+  </defs>
+  <g fill="none" stroke="currentColor" stroke-width="14.0">
+    <path d="M56.42 170.02A80.9 80.9 0 0 1 165.28 52.96"/>
+    <path d="M74.72 187.04A80.9 80.9 0 0 0 183.58 69.98"/>
+    <path d="M73.96 151.15A51.1 71.8 0 0 1 153.43 65.7"/>
+    <path d="M86.57 174.3A51.1 71.8 0 0 0 166.04 88.85"/>
+    <path stroke-width="14.4" mask="url(#pz-huecos)" d="M62.15 182.3L190.17 44.63"/>
+    <circle cx="62.15" cy="182.3" r="14.75" stroke-width="10.5"/>
+    <circle cx="172.47" cy="63.67" r="10.5" stroke-width="7"/>
+    <circle cx="120.0" cy="33.9" r="5.5" stroke-width="4.6"/>
+    <circle cx="33.9" cy="120.0" r="5.5" stroke-width="4.6"/>
+    <circle cx="206.1" cy="120.0" r="5.5" stroke-width="4.6"/>
+    <circle cx="120.0" cy="206.1" r="5.5" stroke-width="4.6"/>
+    <circle cx="68.9" cy="120.0" r="6.1" stroke-width="5.8"/>
+    <circle cx="171.1" cy="120.0" r="6.1" stroke-width="5.8"/>
+  </g>
+  <polygon fill="currentColor" points="208.7,24.71 203.36,56.88 176.99,32.37"/>
+</svg>
